@@ -93,8 +93,8 @@ keep variables between commands, write the literal paths into each command inste
    that a query string bypasses; `forbidden_hosts` for a compromised or retired host that must
    never be fetched; `db.installs` for each WordPress database; reviewer models under `models`.
 
-The repository README documents every key and every validation rule:
-https://github.com/SameerKhan/site-audit-kit#readme
+The reference page documents every key and every validation rule:
+https://github.com/SameerKhan/site-audit-kit/blob/main/docs/reference.md#config-reference
 
 ## Workflow
 

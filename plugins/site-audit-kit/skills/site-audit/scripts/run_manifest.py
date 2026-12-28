@@ -6,7 +6,7 @@ Usage:
                   [--baseline-dir PATH] [--first-run] [--json]
 
 Settings come from the Site Audit Kit config (--config, else $SITE_AUDIT_CONFIG, else
-~/.config/site-audit-kit/config.json); see audit_config.py and the README. Every child process
+~/.config/site-audit-kit/config.json); see audit_config.py and docs/reference.md. Every child process
 (sfcall.sh included) runs with SITE_AUDIT_CONFIG set to the absolute path of the file loaded
 here, so it reads the same settings.
 

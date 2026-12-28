@@ -2,6 +2,16 @@
 
 Plugin versions live in `plugins/site-audit-kit/.claude-plugin/plugin.json`.
 
+## 1.0.2 (2026-12-28)
+
+No tool changed what it does.
+
+- New README. The threat model, every guarantee, every setting and every exit code moved to
+  `docs/reference.md`, word for word.
+- `scripts/demo.py` shows the guard rails on made-up data, offline.
+- `docs/example-report.md` is a real report, from a run on example.com.
+- CI runs the demo, and its actions moved to the current versions.
+
 ## 1.0.1 (2026-10-19)
 
 Security fixes:

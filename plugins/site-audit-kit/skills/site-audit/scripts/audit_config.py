@@ -205,7 +205,7 @@ DEFAULTS = {
         # Aliases of the read-only DB users that must exist in DATABASES.
         "readonly_aliases": [],
         "public_post_types": ["post", "page"],
-        # {name: install}; see README for the install keys.
+        # {name: install}; see docs/reference.md in the repository for the install keys.
         "installs": {},
     },
     "redaction": {

@@ -36,7 +36,10 @@ PY
 # 5. No compiled Python is tracked.
 if git ls-files 2>/dev/null | grep -E '(__pycache__/|\.pyc$)'; then err "compiled Python is tracked"; fi
 
-# 6. Every test suite passes with an empty HOME and no config.
+# 6. The README's demo refuses what it should.
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/demo.py >/dev/null || err "scripts/demo.py let something through"
+
+# 7. Every test suite passes with an empty HOME and no config.
 home=$(mktemp -d)
 cleanup() { rm -rf "$home" "$SKILL/scripts/tests/_tmp"; }
 trap cleanup EXIT
