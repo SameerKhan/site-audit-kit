@@ -76,7 +76,7 @@ flowchart TD
   F --> G[Write the report, each finding measured twice]
 ```
 
-The second audit is where it gets useful, because it starts with your last report and tells you what is fixed, what is still open and what came back.
+The second audit is where it gets useful, because it starts with your last reviewed report and tells you what is fixed, what is still open and what came back.
 
 It only measures. It does not change your site, your database or your DNS unless you ask for that separately.
 
