@@ -93,6 +93,14 @@ It only measures. It does not change your site, your database or your DNS unless
 
 <br>
 
+One line, if you have Node 22.20 or newer:
+
+```bash
+npx skills add SameerKhan/site-audit-kit -g -a claude-code
+```
+
+Or by hand:
+
 ```bash
 git clone https://github.com/SameerKhan/site-audit-kit
 mkdir -p ~/.claude/skills
